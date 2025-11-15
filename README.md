@@ -18,3 +18,6 @@ git commit -m "commit message": commits the changes with a message about the cha
 git log: it shows the all the commits of the repo
 git log --oneline: just log in on line
 
+
+.gitkeep: tells the git to keep tracking an empty folder as it is ignored by the git
+.gitignore: tell the git to ignore all the file mentioned in it
