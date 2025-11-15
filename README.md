@@ -1,0 +1,20 @@
+This is only for writing the commands with their purpose
+
+git --version: displays the version of the git installed
+git status: shows the status of all the files
+
+git config --global user.email "your-email@example.com": to configure ur email
+git config --global user.name "Your Name": to configure ur name
+git config --list: lists all your configurations(press q to exit)
+
+git init: make it a git repositary(but before it preferably run git status to check whether it is being trackd or not otherwise initialising it again as a git repo may create a problem)
+
+-(git init)-> working directory -(git add)-> staging area -> git commit -> Repo -> git push -> GitHub
+
+git add .: staged all the files in the folder/directory
+git add <file1> <file2>: staged <file1> and <file2>
+# everytime when u make changes to the file u need to add it to the staging area 
+git commit -m "commit message": commits the changes with a message about the change or anything
+git log: it shows the all the commits of the repo
+git log --oneline: just log in on line
+
