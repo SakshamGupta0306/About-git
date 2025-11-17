@@ -9,7 +9,7 @@ git config --list: lists all your configurations(press q to exit)
 
 git init: make it a git repositary(but before it preferably run git status to check whether it is being trackd or not otherwise initialising it again as a git repo may create a problem)
 
--(git init)-> working directory -(git add)-> staging area -> git commit -> Repo -> git push -> GitHub
+-(git init)-> working directory -(git add)-> staging area -(git commit)-> Repo -(git push)-> GitHub
 
 git add .: staged all the files in the folder/directory
 git add <file1> <file2>: staged <file1> and <file2>
@@ -28,6 +28,13 @@ git branch:Tells u what all branches are there
 git branch <branchName>:Makes the branch with that name
 git switch <branchName>: switches to that branch name
 git log - This command shows the commit history for the current branch.
-git switch main - This command switches to the main branch.
 git switch -c dark-mode - This command creates a new branch called dark-mode. the -c flag is used to create a new branch.
-git checkout orange-mode - This command switches to the orange-mode branch.
+git checkout orange-mode - This command switches to the orange-mode branch.//Avoid using this instead prefer to use switch 
+git branch -d <branch-name>:You can delete a branch
+git branch -m <old-branch-name> <new-branch-name>:You can rename a branch
+
+Merging
+
+git merge <branchName>: Merges the branch with the the branch u are currently in
+# But dome time there could me some discrepesncies so you need to solve it manually
+git merge --abort: to abort the merger 
