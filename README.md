@@ -46,7 +46,7 @@ git diff --staged: shows the changes between your last commit and the staging ar
 git diff <branch-name-one> <branch-name-two>   OR   git diff branch-name-one..branch-name-two: compares the difference between two branches.   
 git diff <commit-hash-one> <commit-hash-two>: compares the difference between two commits.
 
-Git Stash
+Git Stash:: Conflicting changes will not allow you to switch branches without committing the changes. Another alternative is to use the git stash command to save your changes in a temporary location.
 
 git stash: saves your changes in a temporary location. It is like a stack of changes that you can access later.
 git stash save "work in progress on X feature": same just to stash with some message
@@ -57,3 +57,13 @@ git stash pop: apply and drop the stash
 git stash drop: drop the stash
 git stash apply stash@{0} <branch-name>: apply the stash to a specific branch
 git stash clear: clear the stash
+
+Git Tags
+
+git tag <tag-name>: create a tag
+git tag -a <tag-name> -m "Release 1.0": create an annotated tag
+git tag: list all tags
+git tag <tag-name> <commit-hash>: tag a specific commit
+git push origin <tag-name>: push tags to a remote repository
+git tag -d <tag-name>: delete a tag 
+git push origin :<tag-name>: delete a tag on a remote repository
