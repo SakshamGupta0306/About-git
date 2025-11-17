@@ -21,3 +21,6 @@ git log --oneline: just log in on line
 
 .gitkeep: tells the git to keep tracking an empty folder as it is ignored by the git
 .gitignore: tell the git to ignore all the file mentioned in it
+
+
+# this will be discrepencies 
