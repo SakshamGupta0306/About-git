@@ -87,3 +87,6 @@ git remote add origin <url link>: To connect it to ur github repo
 git push <remote-name> <branch-name>: to push on github.<remote-name> is generally origin and <branch-name> is main 
 git push -u <remote-name> <branch-name>: same but just upstream meaning whenever u will push to the main branch it will push to the origin also so u need to run git push only
 git push: after setting up the upstream u can directly push to main branch and origin remote
+
+#Git Clone
+git clone <url link of the code u wanna clone>: to clone the code from the Git
