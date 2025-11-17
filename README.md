@@ -21,3 +21,13 @@ git log --oneline: just log in on line
 
 .gitkeep: tells the git to keep tracking an empty folder as it is ignored by the git
 .gitignore: tell the git to ignore all the file mentioned in it
+
+Branching
+
+git branch:Tells u what all branches are there
+git branch <branchName>:Makes the branch with that name
+git switch <branchName>: switches to that branch name
+git log - This command shows the commit history for the current branch.
+git switch main - This command switches to the main branch.
+git switch -c dark-mode - This command creates a new branch called dark-mode. the -c flag is used to create a new branch.
+git checkout orange-mode - This command switches to the orange-mode branch.
