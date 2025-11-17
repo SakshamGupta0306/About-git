@@ -40,3 +40,20 @@ git merge <branchName>: Merges the branch with the the branch u are currently in
 # But dome time there could me some discrepesncies so you need to solve it manually
 git merge --abort: to abort the merger 
 
+Comparing files or branches
+
+git diff --staged: shows the changes between your last commit and the staging area
+git diff <branch-name-one> <branch-name-two>   OR   git diff branch-name-one..branch-name-two: compares the difference between two branches.   
+git diff <commit-hash-one> <commit-hash-two>: compares the difference between two commits.
+
+Git Stash
+
+git stash: saves your changes in a temporary location. It is like a stack of changes that you can access later.
+git stash save "work in progress on X feature": same just to stash with some message
+git stash list: You can view the list of stashes
+git stash apply: You can apply the stash
+git stash apply stash@{0}: You can apply the specific stash
+git stash pop: apply and drop the stash
+git stash drop: drop the stash
+git stash apply stash@{0} <branch-name>: apply the stash to a specific branch
+git stash clear: clear the stash
