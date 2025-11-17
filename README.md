@@ -68,7 +68,7 @@ git push origin <tag-name>: push tags to a remote repository
 git tag -d <tag-name>: delete a tag 
 git push origin :<tag-name>: delete a tag on a remote repository
 
-Git Rebase
+Git Rebase: use it rarely as it is very powerful tool
 git rebase <branchet>: replay the commits from feature-branch on top of the latest changes in branchet.(Make sure to be in feature branch)
 
 Git Reflog: similar to git log but have the information of deleted branches and it is private so used when u  messed up rebase
@@ -77,3 +77,8 @@ git reflog: show you the history of your commits
 git reflog <commit-hash>: find a specific commit
 git reset --hard <commit-hash>: reset your branch to that reference//Prefer to use this one
 git reset --hard HEAD@{1}: use HEAD@{n} to reset to the nth commit before the one you want to reset to.//But avoid using this
+
+GitHub
+git remote -v:check the remote url setting
+git remote add origin <url link>: To connect it to ur github repo
+git push <remote-name> <branch-name>: to push on github.<remote-name> is generally origin and <branch-name> is main 
